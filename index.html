@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080604">
+  <meta name="description" content="GOVINDA — a golden visual experience dedicated to Lord Venkateswara Swamy.">
+  <title>GOVINDA | Golden Visual Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#">GOVINDA<span>.</span></a><div class="top-note">A GOLDEN VISUAL EXPERIENCE</div></header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">✦ &nbsp; DIVINE LIGHT · GOLDEN GLOW · DEVOTION &nbsp; ✦</p>
+      <h1>Where light meets <em>devotion.</em></h1>
+      <p class="subtitle">An immersive animated tribute to Lord Venkateswara Swamy.</p>
+    </section>
+    <section class="stage-wrap">
+      <div class="stage-frame" id="stage">
+        <canvas id="artCanvas" aria-label="Lord Venkateswara Swamy golden visual animation"></canvas>
+        <div class="stage-caption" id="stageCaption">A MOMENT OF DIVINE LIGHT</div>
+        <div class="loading" id="loading"><span class="loader"></span><span>Loading the artwork…</span></div>
+      </div>
+      <div class="controls">
+        <button class="primary-btn" id="playBtn" disabled>▶ &nbsp; Begin experience</button>
+        <button class="control-btn" id="replayBtn" disabled>Replay</button>
+        <button class="control-btn" id="fullscreenBtn" disabled>Fullscreen</button>
+        <span class="status" id="statusText">Loading image…</span>
+      </div>
+    </section>
+    <section class="details"><div class="detail-line"></div><p class="mantra">OM NAMO VENKATESAYA</p><p class="detail-copy">A visual journey through golden light, intricate detail and a moment of stillness.</p></section>
+  </main>
+  <footer>GOVINDA <span>•</span> CREATED WITH DEVOTION</footer>
+  <script src="script.js"></script>
+</body>
+</html>
